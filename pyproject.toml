@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "offline-info-probe"
+version = "0.1.0"
+description = "A fixed public marker for testing package and information retrieval."
+readme = "README.md"
+requires-python = ">=3.8"
+
+[project.scripts]
+offline-info-probe = "offline_info_probe:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
